@@ -68,6 +68,7 @@ Incluye:
 - Google Data Analytics Professional Certificate (en progreso)
 - Fundamentos de Análisis de Datos de CISCO (MICITT de Costa Rica) (en progreso)
 - Google AI Professional Certificate (en progreso)
+
 ## Contacto
 
 LinkedIn:  
